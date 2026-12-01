@@ -346,6 +346,7 @@ FPS, average frame time, p95 frame time, draw calls, triangle count, and scene b
 configurable number of ribbon paths and segments.
 
 Two material paths are available:
+
 - `GLSL WebGL`: the package's current `ShaderMaterial` implementation for WebGL testing.
 - `TSL WebGPU`: an experimental WebGPU-compatible node material imported from
   `@moritzbrantner/r3f-vector-effects/experimental/tsl`.
