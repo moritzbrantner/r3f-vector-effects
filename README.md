@@ -23,6 +23,7 @@ bun add @moritzbrantner/r3f-vector-effects three react react-dom @react-three/fi
 ```
 
 Peer dependencies:
+
 - `react`
 - `react-dom`
 - `three`
@@ -275,6 +276,7 @@ const geometry = buildRibbonGeometry(points, {
 ```
 
 `buildRibbonGeometry` writes:
+
 - `position`
 - `normal`
 - `uv`
