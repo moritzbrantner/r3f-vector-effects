@@ -70,10 +70,9 @@ export const MotionTrail = React.forwardRef<THREE.Mesh, MotionTrailProps>(functi
     const last = trail.length > 0 ? trail[trail.length - 1] : undefined;
 
     if (!last || last.distanceToSquared(WORLD_POSITION) > minDistanceSquared) {
-      trail.push(WORLD_POSITION.clone());
-      while (trail.length > maxPoints) {
-        trail.shift();
-      }
+      // The path geometry is memoized on the array identity, so every update needs a new array.
+      const next = [...trail, WORLD_POSITION.clone()];
+      pointsRef.current = next.slice(Math.max(0, next.length - maxPoints));
       forceVersion();
     }
   });
